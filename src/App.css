@@ -1,38 +1,90 @@
-.App {
-  text-align: center;
+
+.app {
+  background-color: #e2e2e2;
+  padding: 24px;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.users-page {
+  margin: 0 auto;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.users-page__title {
+  margin: 0 0 16px;
+  font-size: 28px;
+  color: #1d1d1f;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.users-page__list {
+  display: grid;
+  gap: 12px;
+}
+
+.users-page__search {
+  padding: 8px;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+}
+
+.users-page__state {
+  font-size: 18px;
+  color: #1d1d1f;
+}
+
+.users-page__state--error {
+  color: #c62828;
+}
+
+.user-card {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 12px;
+  background-color: #ffffff;
+  padding: 12px;
 }
 
-.App-link {
-  color: #61dafb;
+.user-card__image {
+  width: 64px;
+  height: 64px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+.user-card__title {
+  font-size: 18px;
 }
+
+.user-card__text {
+  font-size: 14px;
+  color: #424141;
+}
+
+.user-form {
+  margin-bottom: 12px;
+}
+
+.user-form__input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 4px;
+  box-sizing: border-box;
+}
+
+.user-form__button {
+  padding: 8px 12px;
+}
+
+.user-form__error {
+  margin: 0 0 8px;
+  color: #c62828;
+  font-size: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
